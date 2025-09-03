@@ -1,0 +1,101 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skills</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  </head>
+  <body class="skills">
+    <video autoplay loop muted plays-inline class="back-vid">
+      <source src="images/galaxy.mp4" type="video/mp4" />
+    </video>
+
+    <section class="main-section">
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="skills.html">Skills</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero">
+        <div class="hero-info scroll-section">
+          <h3 style="font-size:35px;">Skills</h3>
+          <p style="font-size:20px;">
+            I am proficient in C++, Python, HTML, CSS, and JavaScript. I also have experience with frameworks like Bootstrap, and tools such as Git and Visual Studio Code.
+          </p>
+
+          <h2 style="font-size:35px;">Professionally Experienced</h2>
+
+          <div class="Buttons">
+            <ul class="ul-icons">
+              <li style="font-size:23px;">
+                <strong>Programming Languages:</strong> C++, Python, HTML, CSS, JavaScript.
+              </li>
+            </ul>
+          </div>
+
+          <div class="Buttons">
+            <ul class="ul-icons">
+              <li style="font-size:23px;">
+                <strong>Frameworks & Tools:</strong> Bootstrap, Git, VS Code, React.js (basics), Node.js (basics).
+              </li>
+            </ul>
+          </div>
+
+          <div class="Buttons">
+            <ul class="ul-icons">
+              <li style="font-size:23px;">
+                <strong>Databases:</strong> MySQL, MongoDB.
+              </li>
+            </ul>
+          </div>
+          <div class="Buttons">
+            <ul class="ul-icons">
+              <li style="font-size:23px;">
+                <strong>Problem-Solving & CS Core Skills:</strong> Debugging, problem-solving, teamwork, documentation.
+              </li>
+            </ul>
+          </div>
+          <div class="Buttons">
+            <ul class="ul-icons">
+              <li style="font-size:23px;">
+                <strong>Other Skills:</strong> Debugging, problem-solving, teamwork, documentation.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-img scroll-section">
+          <img src="images/man1.png" alt="person-img" />
+        </div>
+      </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init();</script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      gsap.utils.toArray(".scroll-section").forEach((el) => {
+        gsap.from(el, {
+          y: 100, opacity: 0, duration: 1.2,
+          scrollTrigger: { trigger: el, start: "top 85%", toggleActions: "play none none reverse" }
+        });
+      });
+
+      gsap.to(".hero-img img", { y: -30, duration: 3, repeat: -1, yoyo: true, ease: "sine.inOut" });
+
+      window.addEventListener("scroll", () => {
+        document.querySelector(".back-vid").style.transform = `translateY(${window.scrollY * 0.2}px)`;
+      });
+    </script>
+  </body>
+</html>

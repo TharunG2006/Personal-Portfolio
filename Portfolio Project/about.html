@@ -1,0 +1,77 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  </head>
+  <body class="about">
+    <video autoplay loop muted plays-inline class="back-vid">
+      <source src="images/galaxy.mp4" type="video/mp4" />
+    </video>
+
+    <section class="main-section">
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero">
+        <div class="hero-info">
+          <h1>About Me!</h1>
+          <h2 style="font-size:35px;">Hi, I'm Tharun</h2>
+          <h3 style="font-size:35px;">I'm a Developer</h3>
+          <p style="font-size:20px;">
+            Hello! I'm Tharun, a passionate developer. I love exploring new ideas and pushing the boundaries of what's possible. 
+            Web and game development started as hobbies but have grown into a professional journey. 
+            My hobbies include playing video games, watching movies, reading books, listening to music, and driving.
+          </p>
+
+          <h2 style="font-size:35px;">Background & Education</h2>
+
+          <div class="Buttons">
+            <ul class="ul-icons">
+              <li style="font-size:23px;">
+                <strong>Education:</strong> Computer Science and Mathematics, Rose Mary Model School, Tirunelveli.
+              </li>
+            </ul>
+          </div>
+          <div class="Buttons">
+            <ul class="ul-icons">
+              <li style="font-size:23px;">
+                <strong>Degree:</strong> Bachelor of Engineering in Computer Science and Engineering at NEC, Kovilpatti.
+              </li>
+            </ul>
+          </div>
+          <div class="Buttons">
+            <ul class="ul-icons">
+              <li style="font-size:23px;">
+                <strong>Hobbies:</strong> Gaming, movies, reading, music, and driving.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-img">
+          <img src="images/man1.png" alt="person-img" />
+        </div>
+      </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init();</script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>
+      gsap.to(".hero-img img", { 
+        y: -30, duration: 3, repeat: -1, yoyo: true, ease: "sine.inOut" 
+      });
+    </script>
+  </body>
+</html>
